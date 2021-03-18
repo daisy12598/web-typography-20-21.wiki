@@ -2,6 +2,8 @@
 
 Voor het vak webtypografie heb ik een visuele closed caption gemaakt voor mensen die geen geluid kunnen horen. In deze Wiki staat mijn proces en de onderbouwing van mijn design keuzes beschreven
 
+
+
 ## Het Proces
 
 ### Week 1:
@@ -68,13 +70,32 @@ In het fragment van The Blade Runner komen 4 stemmen aan het licht: De interview
 
 - de baas/leider (voice 4) : De stem is net zo monotoom en duidelijk als voice 1. Ik heb daarom voor hetzelfde font gekozen als voice 1 : "Brenner Sans Condensed". Echter heb ik wel onderscheid gemaakt door deze stem een andere kleur te geven (blauw #76BEFF;).
 
+Als laatste heb ik het font "Brenner Slab" gebruikt om de geluiden tekstueel in beeld te laten verschijnen. Voorbeelden:
+[Alarm], [Police Siren], [High Two Tone Alarm], [High Pitch Tone Getting Louder] en [Tension-Building Music].
+
 **Achtergrond kleuren:**
 In het fragment heb ik vooral de focus gelegd op het nabootsen van geluiden door kleurgebruik. Zo heb ik het eerste buzzer alarm rood gekleurd en op het geluid getimed. Ook de 2 toon alarmen heb ik op het geluid getimed en de 2 verschillende tonen met 2 kleuren gevisualiseerd (toon 1: blauw #069AFF en toon 2: groen #00FF73). Naar mijn idee zijn die geluiden erg goed gelukt.
 
 Bij het verhoor ben ik vooral gaan experimenteren met kleur. Ik wilde de hoge pieptoon visualiseren zoals je in het fragment hoort: het wordt steeds luider en steeds meer aanwezig. Uiteindelijk heb voice 1 en 2 getimed op kleur. Ik merkte dat voice 1 steeds duidelijker en qua intonatie harder ging praten. Hetzelfde gebeurt er met de pieptoon. Voice 1 wordt daarom elke keer wanneer hij een nieuwe vraag stelt steeds (opbouwend) feller blauw. Voice 2 blijft neutraal, monotoon en laag terug antwoorden. Deze stem veranderd daarom niet van kleur. Aan het einde wordt de pieptoon zo overheersend dat ik een beetje chaos en irritatie wilde opwekken. Dit heb ik gedaan door de gebruikte kleuren snel en afwisselend in elkaar te laten overlopen. Wanneer de pieptoon stopt, stoppen ook de kleurveranderingen. De pieptoon is nu uit.
 
-**Beweging **
-In het tweede interview/verhoor van Constant K wordt er mysterieuze, spanning opbouwende muziek afgespeeld. Deze muziek wordt tijdens het verhoor steeds sterker en intenser. Dit heb ik nagebootst door het frame steeds verder in te laten zoomen. Dit zorgt ervoor dat de de kijker steeds verder in het beeld wordt meegezogen en mee wordt genomen in de spanning van het interview/verhoor. Wanneer de muziek stopt, wordt het beeld ook abrupt gestopt. Dit creeert een soort 'back to reality' effect: de spanning is over, Constant K is niet geslaagd voor de test.
+**Beweging**
+In het tweede interview/verhoor van Constant K wordt er mysterieuze, spanning opbouwende muziek afgespeeld. Deze muziek wordt tijdens het verhoor steeds sterker en intenser. Dit heb ik nagebootst door het frame steeds verder in te laten zoomen. Dit zorgt ervoor dat de de kijker steeds verder in het beeld wordt meegezogen en mee wordt genomen in de spanning van het interview/verhoor. Wanneer de muziek stopt, wordt het beeld ook abrupt gestopt. Dit creëert een soort 'back to reality' effect: de spanning is over, Constant K is niet geslaagd voor de test.
 
- 
+## Principes
+
+- Ignore conventions: Conventies zijn ontwerpnormen of -regels die de gebruiker helpen in de ontwerp of product. Conventies zijn ontworpen door en dus bedoeld voor ontwerpers. Niet al deze conventies werken voor niet-ontwerpers. Vooral voor mensen met een handicap, moeten we deze conventies heroverwegen. 
+
+In mijn project heb ik de conventies overwogen door bijvoorbeeld tijdens het verhoor met kleur veel te experimenteren of bij het 2e verhoor het beeld te laten bewegen om geluid op een andere manier na te maken.
+
+- Prioritise Identity: De identiteit van digitale ontwerpers zeer goed vertegenwoordigd, soms iets te veel. De identiteit van mensen die bijvoorbeeld een handicap hebben is in veel gevallen niet goed vertegenwoordigd. Er wordt te weinig rekening gehouden met deze groep mensen. Wanneer we wél met deze groep rekening wordt gehouden in een ontwerp, kunnen er nieuwe conventies opgesteld worden. Hierdoor worden ontwerpen geschikt voor iedereen, ook voor mensen met een handicap.
+
+De identiteit van Darice: Darice houdt van minimalistisch en geluiden voelen op een alternatieve manier. Door speeling met passende typografie, kleur, en beweging kan zij geluiden toch ervaren.
+
+De identiteit van de film: De identiteit van The Blade Runner is donker en mysterieus. Er wordt gebruik gemaakt van waarschuwende geluiden (sirenes en alarmen) en spanning opbouwende geluiden en muziek.
+
+Mijn identiteit: Tijdens dit project heb ik de geluiden op mijn eigen manier geïnterpreteerd. Ik houd zelf van het minimalistische. Dat heb ik overgebracht door een relatief rustige visuele elementen. Deze worden echter wel afgewisseld met opbouwende pieken (verhoor). Irritaties heb ik visueel weer gegeven door een overgang van donkere kleuren naar fellere kleuren en deze snelle afwisseling hiervan. Daarnaast heb in spanning opbouw minimalistisch weergegeven door de kijker steeds meer in het beeld 'op te zuigen' en wanneer het over is het bewegend beeld meteen te stoppen. 
+
+- Study situations: Om je in te kunnen leven in een gebruiker met een handicap is het goed om bepaalde situaties van die personen te bestuderen. Dit heb ik tijdens het project gedaan d.m.v. een interview en een feedback gesprek met een persoon met een handicap (Darice).
+
+- Add nonsense: Door onzin toe te voegen kun je op ideeën komen die niet per se voor de hand liggend zijn. Deze ideeën kunnen je concept aanvullen en beter maken. In mijn project ben ik door 'onzin' toe te voegen op het idee gekomen om de achtergrond (bij het verhoor) continu over te laten lopen in een fellere kleur. Dit resulteerde in irritatie bij Darice en bootste zo de irritante hoge pieptoon na.
 
