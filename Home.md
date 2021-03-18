@@ -22,7 +22,7 @@ Feedback (Vasilis):
 
 Daarnaast hadden we onze 1e ontmoeting met Darice.
 
-Inzichten wensen van Darice:
+**Inzichten wensen van Darice:**
 
 - Darice is slechthorend geworden dus ze weet hoe geluid klinkt (en ze weet wat ze mist)
 - Ze let in het dagelijks leven meer op andere dingen die ze met haar andere zintuigen waar kan nemen
@@ -34,14 +34,14 @@ Inzichten wensen van Darice:
 
 Na het interview heb ik mijn HTML/ CSS aangepast zodat ik voldoende materiaal had om te kunnen testen met Darice. Ik heb toen de focus gelegd op (achtergrond)kleur.
 
-Feedback (Darice):
+**Feedback (Darice):**
 
 - "Fuck off skinjob" kan anders en beter gevisualiseerd worden. Hij zegt de zin snauwend / fluisterend. In mijn CSS komt het nu over alsof hij het schreeuwt.
 - Geef de geluiden aan met tekst. Voorbeelden: [Alarm] , [High tone] etc.
 - "Whithin cells interlinked" zegt Constant K 3x. Probeer ook te visualiseren dat hij dat 3x zegt.
 - De achtergrond kleuren bij het verhoor wekken irritaties op bij Darice. Ze vind het goed dat ik hiermee geexperimenteerd heb, echter is het naar haar smaak iets te druk omdat ze van minimalistisch houdt.
 
-Feedback (Vasillis):
+**Feedback (Vasillis):**
 
 - De achtergrond kleuren bij het verhoor zijn in het begin nog iets te braaf. Het mag nog iets irritanter. Momenteel geven de kleuren een soort van golvende beweging voor een vloeiend geluid. Dit past misschien beter in het tweede deel van het fragment (het 2e verhoor).
 - De grootte van de tekst mag voor voice 1 en voice 2 iets meer in balans zijn. Voice 1 is momenteel een stuk groter dan voice 2 (Constant K) waardoor het lijkt dat voice 1 veel harder spreekt, wat niet zo is.
@@ -49,7 +49,7 @@ Feedback (Vasillis):
 
 ### Week 3
 
-Laatste feedback (Vasillis):
+**Laatste feedback (Vasillis):**
 
 - De tekst kan beter gepositioneerd worden. De teksten staan nu zo veel uit elkaar dat men een beetje moet zoeken waar de ondertiteling komt. Misschien kan de tekst wat dichter bij elkaar of meer betrekken bij het beeld/fragment
 - Timing nog even checken!
