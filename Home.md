@@ -12,7 +12,7 @@ In week 1 heb ik voornamelijk mij voornamelijk (opnieuw) ingelezen over HTML en 
 - Het onderscheiden van de stemmen door kleur en/of typografie (voice 1, 2, 3 en 4)
 - Achtergrond kleuren
 
-Feedback (Vasilis):
+**Feedback (Vasilis):**
 
 - Probeer dingen uit
 - Probeer goed naar de geluiden te luisteren en experimenteer
@@ -54,5 +54,17 @@ Na het interview heb ik mijn HTML/ CSS aangepast zodat ik voldoende materiaal ha
 - De tekst kan beter gepositioneerd worden. De teksten staan nu zo veel uit elkaar dat men een beetje moet zoeken waar de ondertiteling komt. Misschien kan de tekst wat dichter bij elkaar of meer betrekken bij het beeld/fragment
 - Timing nog even checken!
 - De kleuren werken nu niet irritant omdat de overgangen nu op de timing van de stemmen zitten. Misschien nog wat variëren in kleuren?
+
+## Onderbouwing design keuzes
+
+Typografie:
+In het fragment van The Blade Runner komen 4 stemmen aan het licht: De interviewer, een baas/leider (persoon aan het einde van het eerste interview) Constant K en de snauwende voorbijganger. Al deze stemmen heb ik door positionering en verschil in typografie een eigen karakter gegeven:
+
+- De interviewer (voice 1) : De stem is heel monotoom en duidelijk. Hij stelt de vragen in beide interviews duidelijk en erg vastberaden. Ik gekozen voor het font "Brenner Sans Condensed" omdat dit een strak en duidelijk font is. Hierdoor is het font passend bij de stem/ het karakter.
+
+- Constant L (voice 2) : De stem vertelt een verhaal en is wat rustiger en lager. Ik heb gekozen voor het font "Brenner" omdat dit een wat menselijker en sierlijker letter is. Ook is er nu een sterke onderscheid tussen voice 1 en voice 2 wat erg van belang is tijdens het interview/verhoor.
+
+- de baas/leider (voice 4) : De stem is net zo monotoom en duidelijk als voice 1. Ik heb daarom voor hetzelfde font gekozen als voice 1 : "Brenner Sans Condensed". Echter heb ik wel onderscheid gemaakt door deze stem een andere kleur te geven (blauw #76BEFF;).
+
  
 
