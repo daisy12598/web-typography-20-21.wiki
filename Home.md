@@ -18,9 +18,21 @@ Feedback (Vasilis):
 - Probeer goed naar de geluiden te luisteren en experimenteer
 - Bereid het gesprek met Darice goed voor en bedenk voorafgaand met de groep vragen over wat jullie te weten willen komen
 
-Week 1:
+### Week 2:
 
-In week 2 heb ik veel aanpassingen gedaan in de CSS en de focus gelegd op (achtergrond)kleur. Daarnaast hadden we onze 1e (en laatste) feedback gesprek gehad met Darice.
+Daarnaast hadden we onze 1e ontmoeting met Darice.
+
+Inzichten wensen van Darice:
+
+- Darice is slechthorend geworden dus ze weet hoe geluid klinkt (en ze weet wat ze mist)
+- Ze let in het dagelijks leven meer op andere dingen die ze met haar andere zintuigen waar kan nemen
+- Darice kiest haar bioscopen uit op basis van hoe goed ze het geluid kan voelen in de bioscoop. Dat wil ze ook met dit project ervaren
+- Een omschrijving zoals [muziek] is voor haar niet genoeg. Het vertelt heel weinig over het geluid
+- Ze houdt niet van te veel beweging
+- Kleur gebruik kan geluiden omschrijven / verbeelden. Echter moeten deze wel passend zijn bij het geluid, niet te vel zijn en niet te simpel. Je moet dus zoeken naar een goede balans
+- Darice wil graag vooruit kunnen lezen. Hierbij vindt ze het belangrijk dat er goed onderscheid wordt gemaakt in wie wat zegt. Dit kan door positionering, [namen] of verschil in lettertypes
+
+Na het interview heb ik mijn HTML/ CSS aangepast zodat ik voldoende materiaal had om te kunnen testen met Darice. Ik heb toen de focus gelegd op (achtergrond)kleur.
 
 Feedback (Darice):
 
@@ -34,4 +46,13 @@ Feedback (Vasillis):
 - De achtergrond kleuren bij het verhoor zijn in het begin nog iets te braaf. Het mag nog iets irritanter. Momenteel geven de kleuren een soort van golvende beweging voor een vloeiend geluid. Dit past misschien beter in het tweede deel van het fragment (het 2e verhoor).
 - De grootte van de tekst mag voor voice 1 en voice 2 iets meer in balans zijn. Voice 1 is momenteel een stuk groter dan voice 2 (Constant K) waardoor het lijkt dat voice 1 veel harder spreekt, wat niet zo is.
 - "Fuck off skinjob" komt nog steeds niet helemaal goed tot zijn recht
+
+### Week 3
+
+Laatste feedback (Vasillis):
+
+- De tekst kan beter gepositioneerd worden. De teksten staan nu zo veel uit elkaar dat men een beetje moet zoeken waar de ondertiteling komt. Misschien kan de tekst wat dichter bij elkaar of meer betrekken bij het beeld/fragment
+- Timing nog even checken!
+- De kleuren werken nu niet irritant omdat de overgangen nu op de timing van de stemmen zitten. Misschien nog wat variëren in kleuren?
+ 
 
