@@ -4,7 +4,7 @@ Voor het vak webtypografie heb ik een visuele closed caption gemaakt voor mensen
 
 ## Het Proces
 
-Week 1:
+### Week 1:
 
 In week 1 heb ik voornamelijk mij voornamelijk (opnieuw) ingelezen over HTML en CSS. Dit omdat het al een tijdje geleden was dat ik HTML en CSS had gebruikt. Daarna ben ik meteen begonnen aan wat aanpassingen in de CSS. Dit was vooral bedoeld om weer even in te komen en te kijken wat ik nog wist. Waar ik in week 1 mee heb geexperimenteerd:
 
