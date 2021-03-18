@@ -87,15 +87,19 @@ In het tweede interview/verhoor van Constant K wordt er mysterieuze, spanning op
 
 In mijn project heb ik de conventies overwogen door bijvoorbeeld tijdens het verhoor met kleur veel te experimenteren of bij het 2e verhoor het beeld te laten bewegen om geluid op een andere manier na te maken.
 
-- Prioritise Identity: De identiteit van digitale ontwerpers zeer goed vertegenwoordigd, soms iets te veel. De identiteit van mensen die bijvoorbeeld een handicap hebben is in veel gevallen niet goed vertegenwoordigd. Er wordt te weinig rekening gehouden met deze groep mensen. Wanneer we wél met deze groep rekening wordt gehouden in een ontwerp, kunnen er nieuwe conventies opgesteld worden. Hierdoor worden ontwerpen geschikt voor iedereen, ook voor mensen met een handicap.
+- **Prioritise Identity:** De identiteit van digitale ontwerpers zeer goed vertegenwoordigd, soms iets te veel. De identiteit van mensen die bijvoorbeeld een handicap hebben is in veel gevallen niet goed vertegenwoordigd. Er wordt te weinig rekening gehouden met deze groep mensen. Wanneer we wél met deze groep rekening wordt gehouden in een ontwerp, kunnen er nieuwe conventies opgesteld worden. Hierdoor worden ontwerpen geschikt voor iedereen, ook voor mensen met een handicap.
 
-De identiteit van Darice: Darice houdt van minimalistisch en geluiden voelen op een alternatieve manier. Door speeling met passende typografie, kleur, en beweging kan zij geluiden toch ervaren.
+**De identiteit van Darice:** Darice houdt van minimalistisch en geluiden voelen op een alternatieve manier. Door speeling met passende typografie, kleur, en beweging kan zij geluiden toch ervaren.
 
-De identiteit van de film: De identiteit van The Blade Runner is donker en mysterieus. Er wordt gebruik gemaakt van waarschuwende geluiden (sirenes en alarmen) en spanning opbouwende geluiden en muziek.
+**De identiteit van de film:** De identiteit van The Blade Runner is donker en mysterieus. Er wordt gebruik gemaakt van waarschuwende geluiden (sirenes en alarmen) en spanning opbouwende geluiden en muziek.
 
-Mijn identiteit: Tijdens dit project heb ik de geluiden op mijn eigen manier geïnterpreteerd. Ik houd zelf van het minimalistische. Dat heb ik overgebracht door een relatief rustige visuele elementen. Deze worden echter wel afgewisseld met opbouwende pieken (verhoor). Irritaties heb ik visueel weer gegeven door een overgang van donkere kleuren naar fellere kleuren en deze snelle afwisseling hiervan. Daarnaast heb in spanning opbouw minimalistisch weergegeven door de kijker steeds meer in het beeld 'op te zuigen' en wanneer het over is het bewegend beeld meteen te stoppen. 
+**Mijn identiteit:** Tijdens dit project heb ik de geluiden op mijn eigen manier geïnterpreteerd. Ik houd zelf van het minimalistische. Dat heb ik overgebracht door een relatief rustige visuele elementen. Deze worden echter wel afgewisseld met opbouwende pieken (verhoor). Irritaties heb ik visueel weer gegeven door een overgang van donkere kleuren naar fellere kleuren en deze snelle afwisseling hiervan. Daarnaast heb in spanning opbouw minimalistisch weergegeven door de kijker steeds meer in het beeld 'op te zuigen' en wanneer het over is het bewegend beeld meteen te stoppen. 
 
-- Study situations: Om je in te kunnen leven in een gebruiker met een handicap is het goed om bepaalde situaties van die personen te bestuderen. Dit heb ik tijdens het project gedaan d.m.v. een interview en een feedback gesprek met een persoon met een handicap (Darice).
+- **Study situations:** Om je in te kunnen leven in een gebruiker met een handicap is het goed om bepaalde situaties van die personen te bestuderen. 
 
-- Add nonsense: Door onzin toe te voegen kun je op ideeën komen die niet per se voor de hand liggend zijn. Deze ideeën kunnen je concept aanvullen en beter maken. In mijn project ben ik door 'onzin' toe te voegen op het idee gekomen om de achtergrond (bij het verhoor) continu over te laten lopen in een fellere kleur. Dit resulteerde in irritatie bij Darice en bootste zo de irritante hoge pieptoon na.
+Dit heb ik tijdens het project gedaan d.m.v. een interview en een feedback gesprek met een persoon met een handicap (Darice).
+
+- **Add nonsense:** Door onzin toe te voegen kun je op ideeën komen die niet per se voor de hand liggend zijn. Deze ideeën kunnen je concept aanvullen en beter maken.
+
+In mijn project ben ik door 'onzin' toe te voegen op het idee gekomen om de achtergrond (bij het verhoor) continu over te laten lopen in een fellere kleur. Dit resulteerde in irritatie bij Darice en bootste zo de irritante hoge pieptoon na.
 
