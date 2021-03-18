@@ -83,7 +83,7 @@ In het tweede interview/verhoor van Constant K wordt er mysterieuze, spanning op
 
 ## Principes
 
-- Ignore conventions: Conventies zijn ontwerp normen of -regels die de gebruiker helpen in de ontwerp of product. Conventies zijn ontworpen door en dus bedoeld voor ontwerpers. Niet al deze conventies werken voor niet-ontwerpers. Vooral voor mensen met een handicap, moeten we deze conventies heroverwegen. 
+- **Ignore conventions:** Conventies zijn ontwerp normen of -regels die de gebruiker helpen in de ontwerp of product. Conventies zijn ontworpen door en dus bedoeld voor ontwerpers. Niet al deze conventies werken voor niet-ontwerpers. Vooral voor mensen met een handicap, moeten we deze conventies heroverwegen. 
 
 In mijn project heb ik de conventies overwogen door bijvoorbeeld tijdens het verhoor met kleur veel te experimenteren of bij het 2e verhoor het beeld te laten bewegen om geluid op een andere manier na te maken.
 
